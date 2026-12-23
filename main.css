@@ -18,7 +18,6 @@ body {
 canvas {
     opacity: 0.9;
     border: none;
-    width: ;
     outline: none;
     background: transparent;
     display: block; /* Removes the tiny gap under the canvas */
