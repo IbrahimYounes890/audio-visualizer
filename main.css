@@ -1,0 +1,37 @@
+* {
+    box-sizing: border-box;
+}
+        
+body {
+    display: flex;
+    flex-direction: column;
+    gap: 12px; /* Optional: adds space between stacked items */
+    margin: 0;
+    min-height: 100vh; /* Gives body full screen height so the image scales properly */
+    background-image: url(background.png);
+    background-size: 100%;
+    background-position: center; /* Centers the image instead of zooming into the top-left corner */
+    background-repeat: no-repeat;
+
+}
+
+canvas {
+    opacity: 0.9;
+    border: none;
+    width: ;
+    outline: none;
+    background: transparent;
+    display: block; /* Removes the tiny gap under the canvas */
+}
+
+audio {
+    margin-top: 100px;
+    margin-left: 40%;
+    align-items: center;
+}
+
+input {
+    border-radius: px;
+     margin-left: 40%;
+}
+
